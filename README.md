@@ -1,5 +1,7 @@
 <div align="center">
 
+<p><img src="assets/jackson4rocks-banner.webp" width="100%" alt="Jackson4Rocks — open-source developer"></p>
+
 # 👋 Hi, I'm Leon Sony!
 
 **🐧 Linux · 🤖 Android · 🔓 Open Source**
@@ -33,7 +35,7 @@ idea → code → build → test → break
 
 ## 🚧 `./currently-building`
 
-### 🧩 [GlyphOS](https://github.com/Jackson4Rocks/GlyphOS) · Linux desktop
+### 🧩 [NidhryxOS](https://github.com/NidhryxOS) · Linux desktop
 
 A Nothing-inspired desktop OS built around Arch Linux, Wayland, and a custom shell — not just a theme or a web mock-up.
 
@@ -106,7 +108,7 @@ A redux of LR-Soft's Windows 98 Simulator, bringing the familiar desktop experie
 
 ## 🔭 `up-next`
 
-- **GlyphOS:** keep moving from a working shell toward a real independent Wayland compositor and eventual live ISO/installer.
+- **NidhryxOS:** keep moving from a working shell toward a real independent Wayland compositor and eventual live ISO/installer.
 - **CathodeOS:** continue x86_64 PC bring-up and hardware compatibility work.
 - **Android:** keep iterating on small-screen experiences, music playback, and Android TV apps.
 
