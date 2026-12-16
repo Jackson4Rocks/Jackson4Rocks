@@ -20,7 +20,7 @@
 
 ## 🧑‍💻 `whoami`
 
-I'm **Leon Sony**, a Linux and Android developer with a soft spot for the layers underneath the interface. I work on Android apps, Android TV experiences, Linux desktop projects, and system experiments — trying to make software feel considered on the surface and make sense underneath.
+I'm **Leon Sony**, a Linux and Android developer based in India, with a soft spot for the layers underneath the interface. I work on Android apps, Linux desktop projects, and system experiments, trying to make software feel considered on the surface and make sense underneath.
 
 My workflow is basically:
 
