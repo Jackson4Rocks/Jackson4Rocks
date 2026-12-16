@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="assets/jackson4rocks-banner.webp" width="100%" alt="Jackson4Rocks — open-source developer"></p>
+<p><img src="assets/jackson4rocks-banner.svg" width="100%" alt="Jackson4Rocks — open-source developer"></p>
 
 # 👋 Hi, I'm Leon Sony!
 
