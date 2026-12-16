@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="190" viewBox="0 0 1500 190" fill="none">
+<defs><linearGradient id="g" x1="220" y1="22" x2="1290" y2="168" gradientUnits="userSpaceOnUse"><stop stop-color="#62E8F5"/><stop offset=".5" stop-color="#9880FF"/><stop offset="1" stop-color="#E5A1FF"/></linearGradient><radialGradient id="r" cx="0" cy="0" r="1" gradientTransform="matrix(580 80 -100 500 750 95)" gradientUnits="userSpaceOnUse"><stop stop-color="#30205C" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="1500" height="190" rx="18" fill="#000"/><rect width="1500" height="190" rx="18" fill="url(#r)"/>
+<path d="M35 22H1465V168H35V22Z" stroke="url(#g)" stroke-opacity=".22"/>
+<path d="M85 95H340M1160 95H1415" stroke="url(#g)" stroke-opacity=".42"/>
+<text x="750" y="83" text-anchor="middle" fill="#F4F2FA" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" letter-spacing="2">TAKE A LOOK AT MY MONSTROSITIES!</text>
+<text x="750" y="119" text-anchor="middle" fill="#85899B" font-family="monospace" font-size="14" letter-spacing="3">BUILD THINGS  ·  BREAK THINGS  ·  LEARN WHY THEY BROKE</text>
+<path d="M625 144H875" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/>
+</svg>
