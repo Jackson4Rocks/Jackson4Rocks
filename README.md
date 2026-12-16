@@ -1,15 +1,26 @@
 <div align="center">
 
-<picture>
-  <img src="assets/profile-hero.svg" width="100%" alt="Leon Sony — Linux, Android, low-level development and open source">
-</picture>
-
-<br>
-
-<a href="https://jackson4rocks.github.io/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://github.com/Jackson4Rocks"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://github.com/NidhryxOS"><img src="https://img.shields.io/badge/NIDHRYXOS-000000?style=for-the-badge&logo=linux&logoColor=white" alt="NidhryxOS"></a>
-<a href="mailto:leonsonyk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+  <tr>
+    <td width="27%" align="center" valign="middle" bgcolor="#000000">
+      <img src="assets/profile-ornaments.svg" width="100%" alt="Coffee and code illustrations">
+    </td>
+    <td width="23%" align="center" valign="middle" bgcolor="#000000">
+      <img src="https://github.com/Jackson4Rocks.png?size=256" width="150" alt="Jackson4Rocks profile picture" style="border-radius:50%;border:3px solid #A78BFA;padding:6px;background:#101014">
+    </td>
+    <td width="50%" align="left" valign="middle" bgcolor="#000000">
+      <img src="assets/profile-identity.svg" width="100%" alt="Jackson4Rocks — open-source developer">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center" bgcolor="#000000">
+      <a href="https://jackson4rocks.github.io/"><img src="https://img.shields.io/badge/Website-241B2D?style=for-the-badge&logo=googlechrome&logoColor=D8C6FF" alt="Website"></a>
+      <a href="https://github.com/Jackson4Rocks"><img src="https://img.shields.io/badge/GitHub-241B2D?style=for-the-badge&logo=github&logoColor=D8C6FF" alt="GitHub"></a>
+      <a href="https://github.com/NidhryxOS"><img src="https://img.shields.io/badge/NidhryxOS-241B2D?style=for-the-badge&logo=linux&logoColor=D8C6FF" alt="NidhryxOS"></a>
+      <a href="mailto:leonsonyk@gmail.com"><img src="https://img.shields.io/badge/Email-241B2D?style=for-the-badge&logo=gmail&logoColor=D8C6FF" alt="Email"></a>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -102,5 +113,19 @@ These are ongoing experiments, not fixed release promises. Check each repository
 <br>
 
 <sub>Maintained by Leon Sony · <a href="https://github.com/Jackson4Rocks">Jackson4Rocks</a></sub>
+
+</div>
+
+---
+
+## 👾 `pacman --profile`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jackson4Rocks/Jackson4Rocks/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jackson4Rocks/Jackson4Rocks/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Jackson4Rocks/Jackson4Rocks/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
 </div>
