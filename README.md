@@ -35,13 +35,17 @@ idea → code → build → test → break
 
 ## 🚧 `./currently-building`
 
-### 🧩 [NidhryxOS](https://github.com/NidhryxOS) · Linux desktop
+### 🐉 "NidhryxOS" (https://github.com/NidhryxOS) · Arch Linux distribution
 
-A Nothing-inspired desktop OS built around Arch Linux, Wayland, and a custom shell — not just a theme or a web mock-up.
+An independent Arch Linux-based distribution focused on building a cohesive, refined desktop experience around KDE Plasma 6 — combining the flexibility of Arch with a distinct visual identity and native desktop components.
 
-- The GTK4 desktop shell, panel, dock, command launcher, control center, notification daemon, and system OSD have working implementations.
-- Live system values come from system adapters; the shell also includes an IPC bus and the <code>glyphctl</code> CLI.
-- The independent <code>glyphwm</code> compositor is in development. Window-policy and workspace prototypes exist, while full Smithay surface/runtime integration and a bootable ISO remain future milestones.
+- Arch Linux foundation: A flexible rolling-release base, retaining the underlying Arch ecosystem rather than hiding it behind unnecessary abstraction.
+- KDE Plasma 6: The primary desktop environment and window-management foundation, using KWin.
+- Native interface development: Custom desktop components and applications built with Qt 6, QML, and C++.
+- System and packaging: Pacman and PKGBUILD for package management, with Archiso as the foundation for installation media.
+- Visual identity: A distinctive midnight-navy and ice-blue aesthetic, custom dragon-serpent branding, and a consistent desktop design language.
+
+Development status: Actively under development. The desktop direction and underlying technology stack are established, but implementation is ongoing. There is currently no public ISO release.
 
 ### ✨ [OneGlyph](https://github.com/Jackson4Rocks/OneGlyph) · Nothing Phone (3a) Lite
 
