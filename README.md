@@ -1,118 +1,131 @@
 <div align="center">
 
-<table width="100%" border="0" cellpadding="8" cellspacing="0">
-  <tr>
-    <td width="27%" align="center" valign="middle" bgcolor="#000000">
-      <img src="assets/profile-ornaments.svg" width="100%" alt="Coffee and code illustrations">
-    </td>
-    <td width="23%" align="center" valign="middle" bgcolor="#000000">
-      <img src="https://github.com/Jackson4Rocks.png?size=256" width="150" alt="Jackson4Rocks profile picture" style="border-radius:50%;border:3px solid #A78BFA;padding:6px;background:#101014">
-    </td>
-    <td width="50%" align="left" valign="middle" bgcolor="#000000">
-      <img src="assets/profile-identity.svg" width="100%" alt="Jackson4Rocks — open-source developer">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center" bgcolor="#000000">
-      <a href="https://jackson4rocks.github.io/"><img src="https://img.shields.io/badge/Website-241B2D?style=for-the-badge&logo=googlechrome&logoColor=D8C6FF" alt="Website"></a>
-      <a href="https://github.com/Jackson4Rocks"><img src="https://img.shields.io/badge/GitHub-241B2D?style=for-the-badge&logo=github&logoColor=D8C6FF" alt="GitHub"></a>
-      <a href="https://github.com/NidhryxOS"><img src="https://img.shields.io/badge/NidhryxOS-241B2D?style=for-the-badge&logo=linux&logoColor=D8C6FF" alt="NidhryxOS"></a>
-      <a href="mailto:leonsonyk@gmail.com"><img src="https://img.shields.io/badge/Email-241B2D?style=for-the-badge&logo=gmail&logoColor=D8C6FF" alt="Email"></a>
-    </td>
-  </tr>
+# 👋 Hi, I'm Leon Sony!
+
+**🐧 Linux · 🤖 Android · 🔓 Open Source**
+
+> I build apps, Linux experiences, and open-source software that makes me curious enough to keep digging.
+
+[![Website](https://img.shields.io/badge/Website-Visit%20my%20site-242424?style=flat-square&logo=googlechrome&logoColor=white)](https://jackson4rocks.github.io/)
+[![GitHub](https://img.shields.io/badge/@Jackson4Rocks-242424?style=flat-square&logo=github&logoColor=white)](https://github.com/Jackson4Rocks)
+[![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)](https://kernel.org/)
+[![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white)](https://source.android.com/)
+[![Email](https://img.shields.io/badge/Email-Contact-242424?style=flat-square&logo=gmail&logoColor=white)](mailto:leonsonyk@gmail.com)
+
+
+<p><strong>Offline until March 2027</strong></p>
+
+</div>
+
+---
+
+## 🧑‍💻 `whoami`
+
+I'm **Leon Sony**, a Linux and Android developer with a soft spot for the layers underneath the interface. I work on Android apps, Android TV experiences, Linux desktop projects, and system experiments — trying to make software feel considered on the surface and make sense underneath.
+
+My workflow is basically:
+
+~~~text
+idea → code → build → test → break
+                      ↑           ↓
+                    ship ← fix ← learn
+~~~
+
+## 🚧 `./currently-building`
+
+### 🧩 [GlyphOS](https://github.com/Jackson4Rocks/GlyphOS) · Linux desktop
+
+A Nothing-inspired desktop OS built around Arch Linux, Wayland, and a custom shell — not just a theme or a web mock-up.
+
+- The GTK4 desktop shell, panel, dock, command launcher, control center, notification daemon, and system OSD have working implementations.
+- Live system values come from system adapters; the shell also includes an IPC bus and the <code>glyphctl</code> CLI.
+- The independent <code>glyphwm</code> compositor is in development. Window-policy and workspace prototypes exist, while full Smithay surface/runtime integration and a bootable ISO remain future milestones.
+
+### ✨ [OneGlyph](https://github.com/Jackson4Rocks/OneGlyph) · Nothing Phone (3a) Lite
+
+OneGlyph puts the phone's single Glyph dot to work with music reactions, notification cues, Morse code, timers, metronome, breathing guidance, camera countdowns, and charging feedback. Built for the Nothing Phone (3a) Lite running Nothing OS.
+
+---
+
+## 🪟 `recent-release`
+
+### [Retro98](https://github.com/Jackson4Rocks/Retro98) · Android · v1.0
+
+A redux of LR-Soft's Windows 98 Simulator, bringing the familiar desktop experience to Android. Retro98 includes a Start menu and taskbar, movable and resizable windows, classic utilities, built-in games, a virtual filesystem, and desktop customization.
+
+[**Download Retro98 v1.0 APK**](https://github.com/Jackson4Rocks/Retro98/releases/download/Release/Retro98.v1.0.apk) · [Release notes](https://github.com/Jackson4Rocks/Retro98/releases/tag/Release)
+
+---
+
+## 📦 `projects`
+
+| Project | What it is |
+|---|---|
+| 💻 [CathodeOS](https://github.com/Jackson4Rocks/CathodeROM) | An Android 16-based x86_64 PC/laptop project in bring-up, with generic and LineageOS-based PC paths. Hardware support is still in progress. |
+| 🪟 [Retro98](https://github.com/Jackson4Rocks/Retro98) | An Android desktop simulator inspired by the Windows 98 era, with classic apps, games, movable windows, and a published v1.0 APK. |
+| 🌑 [GlyphDotfiles](https://github.com/Jackson4Rocks/GlyphDotfiles) | A Nothing-inspired Arch Linux + Hyprland desktop setup with AMOLED Black and Pure White themes, Noctalia, Fish, Kitty, and a safer installer. |
+| 🍎 [Tahoe Recovery](https://github.com/Jackson4Rocks/tahoe-recovery) | A GitHub Actions workflow that extracts a macOS Tahoe recovery image from Apple's installer without hosting or redistributing Apple software. |
+| ⏰ [Aevum Clock](https://github.com/Jackson4Rocks/Aevum-Clock) | An Android clock app with alarms, world clock, timers, stopwatch, widgets, and a true-black AMOLED theme. |
+| ✨ [OneGlyph](https://github.com/Jackson4Rocks/OneGlyph) | A utility for the single Glyph light on the Nothing Phone (3a) Lite running Nothing OS 2.0. |
+| ⌚ [Cipher Launcher](https://github.com/Jackson4Rocks/Cipher-Launcher) | A compact launcher for watches and small Android devices, with separate Watch and Launcher modes protected by different PINs. |
+| 🎵 [Oryn Player](https://github.com/Jackson4Rocks/Oryn-Player) | An AMOLED-friendly local music player. The current project is UI-focused, with MediaStore scanning and playback-engine work on the roadmap. |
+| 🛡️ [AppGuard](https://github.com/Jackson4Rocks/AppGuard) | An Android app locker using PIN protection and supported biometric/device authentication. |
+| 📺 [PublivoreTube](https://github.com/Jackson4Rocks/PublivoreTube) | A remote-first YouTube client for Android TV, designed for large screens and D-pad navigation. |
+| 💿 [AvenueBoot](https://github.com/Jackson4Rocks/AvenueBoot) | Completed Linux utility for writing bootable install media. |
+
+---
+
+## 🧰 `~/toolbox`
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### Development
+
+- **Editor:** Visual Studio Code (primary) / Neovim (side editor)
+- **Terminal:** Fish + custom config
+- **OS:** Arch Linux
+- **Shell:** Fish / Bash
+- **Version control:** Git + GitHub
+
+</td>
+<td valign="top" width="50%">
+
+### Technologies
+
+<code>Kotlin</code> <code>Java</code> <code>Jetpack Compose</code>  
+<code>Android</code> <code>Android TV</code> <code>AOSP</code>  
+<code>Linux</code> <code>Arch</code> <code>Wayland</code> <code>Hyprland</code>  
+<code>Rust</code> <code>C</code> <code>C++</code> <code>Python</code> <code>Shell</code>  
+<code>Gradle</code> <code>Git</code> <code>CMake</code>
+
+</td>
+</tr>
 </table>
 
-<br>
+## 🔭 `up-next`
 
-<img src="assets/offline-status.svg" width="72%" alt="Offline until March 2027">
+- **GlyphOS:** keep moving from a working shell toward a real independent Wayland compositor and eventual live ISO/installer.
+- **CathodeOS:** continue x86_64 PC bring-up and hardware compatibility work.
+- **Android:** keep iterating on small-screen experiences, music playback, and Android TV apps.
 
-</div>
-
----
-
-## `whoami`
-
-I'm **Leon Sony** — a developer working across Linux and Android, with a particular interest in the layers underneath the interface.
-
-I build apps for Android and Android TV, experiment with Linux desktops and system software, and enjoy figuring out how things work from the inside out. Most of my projects begin with a simple idea and eventually turn into a considerably larger rabbit hole.
-
-```text
-idea → prototype → code → build → test
-                       ↑             ↓
-                    learn ← fix ← break
-```
-
-## `currently-building`
-
-### 🐉 [NidhryxOS](https://github.com/NidhryxOS) · Linux distribution
-
-An independent Arch Linux-based distribution focused on a cohesive desktop experience, KDE Plasma, and practical system tooling.
-
-- KDE Plasma as the desktop environment, with desktop choices exposed through the installer.
-- A branded first-run experience through **Nidhryx Welcome**.
-- **Leviathan**, a kernel manager concept for browsing and managing kernel options.
-- A straightforward Arch-based foundation, with the identity and polish built around it.
-
-### 🖥️ [CathodeOS](https://github.com/Jackson4Rocks/CathodeROM) · x86_64
-
-An Android-based PC and laptop project exploring Android on conventional x86_64 hardware. Hardware compatibility and bring-up work are ongoing.
-
-### ✨ [OneGlyph](https://github.com/Jackson4Rocks/OneGlyph) · Android
-
-A utility project for the single Glyph light on the Nothing Phone (3a) Lite, exploring ways to make the small light useful for everyday feedback and interactions.
+Evexia is a smaller side project rather than a main focus. These are works in progress, not promises of a release date. Build status and downloads belong in each project's own repository.
 
 ---
 
-## `selected-projects`
+## 📬 `contact`
 
-| Project | Description |
-|:--|:--|
-| 🪟 [Retro98](https://github.com/Jackson4Rocks/Retro98) | A Windows 98-inspired desktop simulator for Android, with movable windows, classic utilities, games, and desktop customization. |
-| 📺 [PublivoreTube](https://github.com/Jackson4Rocks/PublivoreTube) | A remote-first video client concept for Android TV, designed around large screens and D-pad navigation. |
-| 🎵 [Oryn Player](https://github.com/Jackson4Rocks/Oryn-Player) | An AMOLED-friendly local music player for Android. |
-| 🔐 [Cipher Launcher](https://github.com/Jackson4Rocks/Cipher-Launcher) | A compact launcher concept for watches and small Android screens, with separate protected spaces. |
-| 🛡️ [AppGuard](https://github.com/Jackson4Rocks/AppGuard) | An Android app-locking project focused on PIN and supported device authentication. |
-| ⏰ [Aevum Clock](https://github.com/Jackson4Rocks/Aevum-Clock) | An Android clock app with alarms, world clock, timers, stopwatch, and widgets. |
-| 🌑 [GlyphDotfiles](https://github.com/Jackson4Rocks/GlyphDotfiles) | A Nothing-inspired Arch Linux and Hyprland desktop setup with Noctalia, Fish, Kitty, and monochrome themes. |
-| 🍎 [Tahoe Recovery](https://github.com/Jackson4Rocks/tahoe-recovery) | A GitHub Actions workflow for obtaining macOS recovery assets from Apple's installer. |
-| 💿 [AvenueBoot](https://github.com/Jackson4Rocks/AvenueBoot) | A Linux utility for writing bootable installation media. |
-| 🧪 [fetchline](https://github.com/Jackson4Rocks/fetchline) | A terminal-focused project for a clean, space-inspired system information experience. |
+Want to talk about a project, report a bug, or share an idea? Send me an email or open an issue on the relevant repository.
 
----
-
-## `toolbox`
+- **Email:** [leonsonyk@gmail.com](mailto:leonsonyk@gmail.com)
+- **GitHub:** [@Jackson4Rocks](https://github.com/Jackson4Rocks)
 
 <div align="center">
 
-| Area | Tools |
-|:--|:--|
-| **Operating system** | Arch Linux |
-| **Editors** | Visual Studio Code · Neovim |
-| **Terminal** | Kitty · Fish · Zsh |
-| **Android** | Kotlin · Java · Gradle · Android SDK |
-| **Linux / Systems** | C · C++ · Rust · Python · Shell |
-| **Desktop** | KDE Plasma · Wayland · Hyprland |
-| **Workflow** | Git · GitHub · Bash |
+### Take a look at my monstrosities!
 
-</div>
-
-## `up-next`
-
-- Keep shaping **NidhryxOS** and its desktop, installer, and system utilities.
-- Continue exploring Android apps and large-screen Android experiences.
-- Build more small tools that solve annoyingly specific problems.
-
-These are ongoing experiments, not fixed release promises. Check each repository for its current status and downloads.
-
----
-
-<div align="center">
-
-<img src="assets/monstrosities.svg" width="100%" alt="Take a look at my monstrosities — Build things, break things, learn why they broke">
-
-<br>
-
-<sub>Maintained by Leon Sony · <a href="https://github.com/Jackson4Rocks">Jackson4Rocks</a></sub>
+*Build things. Break things. Learn why they broke.*
 
 </div>
 
@@ -128,4 +141,10 @@ These are ongoing experiments, not fixed release promises. Check each repository
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Jackson4Rocks/Jackson4Rocks/output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
+</div>
+
+---
+
+<div align="center">
+<sub>Maintained by Leon Sony · 2026</sub>
 </div>
