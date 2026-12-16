@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" fill="none">
+<defs>
+ <linearGradient id="name" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F3FF"/><stop offset=".65" stop-color="#D9C9F5"/><stop offset="1" stop-color="#B59CDB"/></linearGradient>
+ <linearGradient id="pill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34263F"/><stop offset="1" stop-color="#17111F"/></linearGradient>
+</defs>
+<rect width="620" height="250" fill="#000"/>
+<text x="8" y="86" fill="url(#name)" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" letter-spacing="-1.5">Jackson4Rocks</text>
+<text x="12" y="126" fill="#D4C9E2" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing=".3">open-source developer</text>
+<g transform="translate(12 157)">
+ <rect width="151" height="43" rx="13" fill="url(#pill)" stroke="#7F669D" stroke-opacity=".65"/>
+ <circle cx="23" cy="21.5" r="7" fill="#C6B0F0"/>
+ <text x="42" y="28" fill="#E8DDF8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">Linux</text>
+ <rect x="162" width="166" height="43" rx="13" fill="url(#pill)" stroke="#7F669D" stroke-opacity=".65"/>
+ <path d="M182 14H199V29H182Z" stroke="#C6B0F0" stroke-width="2" stroke-linejoin="round"/>
+ <text x="210" y="28" fill="#E8DDF8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">Android</text>
+ <rect x="339" width="127" height="43" rx="13" fill="url(#pill)" stroke="#7F669D" stroke-opacity=".65"/>
+ <path d="M359 21H375M367 13V29" stroke="#C6B0F0" stroke-width="2" stroke-linecap="round"/>
+ <text x="386" y="28" fill="#E8DDF8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">FOSS</text>
+</g>
+<path d="M12 222H575" stroke="#8F75B7" stroke-opacity=".35"/>
+<text x="12" y="241" fill="#847991" font-family="monospace" font-size="12" letter-spacing="1.5">SYSTEMS  /  DESKTOPS  /  APPLICATIONS</text>
+<circle cx="577" cy="33" r="4" fill="#C6B0F0" fill-opacity=".75"/>
+<circle cx="592" cy="33" r="2" fill="#C6B0F0" fill-opacity=".4"/>
+</svg>
