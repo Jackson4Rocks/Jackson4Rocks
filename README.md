@@ -14,9 +14,6 @@
 [![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white)](https://source.android.com/)
 [![Email](https://img.shields.io/badge/Email-Contact-242424?style=flat-square&logo=gmail&logoColor=white)](mailto:leonsonyk@gmail.com)
 
-
-<p><strong>Offline until March 2027</strong></p>
-
 </div>
 
 ---
